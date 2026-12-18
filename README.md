@@ -1,17 +1,11 @@
 <p align="center">
-  <img src="assets/icon_cpu.png" alt="SysBar" width="76">
-</p>
-
-<h1 align="center">SysBar</h1>
-
-<p align="center">
-  <b>Windows 10 ve Windows 11 görev çubuğu için hafif, %100 Türkçe sistem izleme aracı</b>
+  <a href="../../releases/latest"><img src="assets/banner.png" alt="SysBar — Windows Görev Çubuğu Sistem Monitörü" width="100%"></a>
 </p>
 
 <p align="center">
   <a href="../../releases/latest"><img src="https://img.shields.io/badge/son%20s%C3%BCr%C3%BCm-v1.0-1F6FEB?style=for-the-badge&labelColor=0B2A5B" alt="Son sürüm"></a>
   <a href="../../releases/latest"><img src="https://img.shields.io/badge/Windows%2010%20%2F%2011-64%20bit-0078D4?style=for-the-badge&labelColor=0B2A5B" alt="Windows 10 / 11"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/lisans-AGPL--3.0-16A34A?style=for-the-badge&labelColor=0B2A5B" alt="AGPL-3.0"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/%C3%BCcretsiz-AGPL--3.0-16A34A?style=for-the-badge&labelColor=0B2A5B" alt="Ücretsiz / AGPL-3.0"></a>
 </p>
 
 <p align="center">
@@ -22,7 +16,7 @@
   <a href="../../releases/latest">Sürüm notları</a>
 </p>
 
-> ✨ **Tek dosya, sıfır kurulum, ~280 KB.** Arka plan servisi kurmadan doğrudan Windows görev çubuğuna yerleşir; yalnızca **1–3 MB RAM** kullanır ve ekran kapandığında sensör okumayı kendiliğinden durdurur.
+> 🪶 **Yok gibi çalışır — çalıştığını bile hissetmezsiniz.** Yalnızca **~280 KB** boyutunda tek bir dosya, **1–3 MB RAM** ve **neredeyse %0 işlemci (CPU) tüketimi** ile bilgisayarınızı hiç yormaz. Sadece bir değer değiştiğinde yeniden çizer, ekran kapandığında kendini tamamen uykuya alır. **Tamamen ücretsiz ve reklamsızdır.**
 
 ---
 
@@ -58,7 +52,7 @@ Görev çubuğunda her bileşen kendi yüksek DPI uyumlu renkli simgesiyle **CPU
 - 🌐 **Tek tıkla hız testi** — Sağ tık → *Hız testi yap* ile indirme ve yükleme hızınızı doğrudan görev çubuğu üzerinden ölçün.
 - 🧩 **Esnek konum ve düzen** — Saat yanında, uygulamalardan sonra ya da sol tarafta; tek satır, iki satır veya otomatik düzen; tüm monitörler ve dikey görev çubukları desteklenir.
 - 🌗 **Açık ve koyu tema uyumu** — Windows görev çubuğunun açık veya koyu temasına otomatik uyum sağlar.
-- 🪶 **Ultra düşük kaynak kullanımı** — Saf Win32 C ile yazılmıştır; yalnızca sayı değiştiğinde yeniden çizer, ekran kapalıyken uykuya geçer.
+- 🪶 **Yok gibi çalışan tüy kadar hafif yapı** — Saf Win32 C koduyla derlenmiştir; kurulum gerektirmez, yalnızca **1–3 MB RAM** ve **neredeyse %0 işlemci** kullanır. Oyun oynarken veya ağır işlerde bilgisayarınızda çalışıp çalışmadığını bile fark etmezsiniz; ekran kapandığında uykuya geçer.
 - 🇹🇷 **Tamamen Türkçe** — Sağ tık menüsü, grafik başlıkları, ipuçları ve tüm uyarı pencereleri %100 Türkçedir.
 - 🔄 **Otomatik güncelleme bildirimi** — Yeni sürüm çıktığında sağ tık menüsünde haber verir; indirme tamamen sizin kontrolünüzdedir.
 
@@ -119,11 +113,19 @@ build.bat
 
 ---
 
+## 🤝 Bağlantılar ve İletişim
+
+- 💻 **GitHub:** [github.com/caglargulcek/SysBar](https://github.com/caglargulcek/SysBar)
+- 📸 **Instagram:** [@aydinrobotik](https://www.instagram.com/aydinrobotik/)
+
+---
+
 ## 📄 Lisans
 
+**SysBar tamamen ücretsiz ve açık kaynaklıdır.**  
 Bu proje **GNU AGPL-3.0** lisansı ile lisanslanmıştır — ayrıntılar için [LICENSE](LICENSE) dosyasına bakın.  
 `pawnio/` klasöründeki sürücü modülleri **LGPL-2.1** lisanslıdır (bkz. [THIRD_PARTY.md](THIRD_PARTY.md)).
 
 ---
 
-<sub>SysBar — Windows 10/11 görev çubuğu sistem monitörü · Açık kaynak (AGPL-3.0)</sub>
+<sub>SysBar — Windows 10/11 görev çubuğu sistem monitörü · Ücretsiz & Açık Kaynak (AGPL-3.0) · © Çağlar Gülcek / @aydinrobotik</sub>

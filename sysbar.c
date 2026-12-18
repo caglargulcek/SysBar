@@ -164,7 +164,9 @@ static int app_dir(wchar_t *out)
 #define APP      L"SysBar"
 #define REGKEY   L"Software\\SysBar"
 #define VERSION  "1.0"
+#define REPO_URL L"https://github.com/caglargulcek/SysBar"
 #define RELEASES L"https://github.com/caglargulcek/SysBar/releases/latest"
+#define IG_URL   L"https://www.instagram.com/aydinrobotik/"
 #define RUNKEY   L"Software\\Microsoft\\Windows\\CurrentVersion\\Run"
 #define WM_TRAY  (WM_APP + 1)
 
@@ -3069,6 +3071,8 @@ static void menu(void)
     AppendMenuW(h, MF_STRING | (g_checkUpdates ? MF_CHECKED : 0), 381, L"Güncellemeleri denetle");
     AppendMenuW(h, MF_SEPARATOR, 0, NULL);
     if (g_safeGpu) AppendMenuW(h, MF_STRING, 395, L"NVIDIA / AMD sensörlerini tekrar aç");
+    AppendMenuW(h, MF_STRING, 391, L"GitHub (caglargulcek/SysBar)");
+    AppendMenuW(h, MF_STRING, 390, L"Instagram (@aydinrobotik)");
     AppendMenuW(h, MF_STRING, 399, L"Çıkış");
 
     POINT pt; GetCursorPos(&pt);
@@ -3108,6 +3112,8 @@ static void menu(void)
     else if (cmd >= 350 && cmd <= 352) { g_rows = cmd - 350; refresh(1); save(); }
     else if (cmd == 370) speed_test();
     else if (cmd == 380) open_link(RELEASES);
+    else if (cmd == 391) open_link(REPO_URL);
+    else if (cmd == 390) open_link(IG_URL);
     else if (cmd == 395) { reg_set(L"SafeGpu", 0); restart_self(); }
     else if (cmd == 381) { g_checkUpdates = !g_checkUpdates; save(); if (g_checkUpdates) check_updates(); }
     else if (cmd == 320) cpu_temp_setup(0);
