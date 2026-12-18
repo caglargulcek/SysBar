@@ -1461,9 +1461,9 @@ static int   g_dpi = 96;
 static DWORD g_where = SHOW_MAIN, g_pos = POS_TRAY, g_rows = ROWS_AUTO;
 
 typedef struct { int glyph, sh, x, y, w, h, al, f; wchar_t t[16]; const wchar_t *slot; COLORREF c; } SEG;
-enum { G_CPU, G_RAM, G_GPU, G_DISK, G_NET, G_BAT };
+enum { G_CPU, G_RAM, G_GPU, G_DISK, G_NET, G_BAT, G_VRAM };
 #define DRAWN(sh) ((sh) == G_BAT)
-#define FLUENT_ICO(sh) ((sh) == G_CPU || (sh) == G_RAM || (sh) == G_GPU || (sh) == G_DISK || (sh) == G_NET)
+#define FLUENT_ICO(sh) ((sh) == G_CPU || (sh) == G_RAM || (sh) == G_GPU || (sh) == G_DISK || (sh) == G_NET || (sh) == G_VRAM)
 
 static void blit_fluent_icon(DWORD *px, int W, int H, int dx0, int dy0, int dsz, int icoId)
 {
@@ -2004,9 +2004,10 @@ static int layout(HDC dc, SEG *sg, int n, int compact, int HB)
         GetTextMetricsW(dc, &tm);
         for (int i = 0; i < n; i++) {
             if (sg[i].glyph) {
-                if (i) X += SC(14) * SS;
-                sg[i].w = sg[i].h = gs;
-                sg[i].y = HB / 2 - gs / 2;
+                int isz = sg[i].glyph == 2 ? SC(17) * SS : gs;
+                if (i) X += (sg[i].glyph == 2 ? SC(9) : SC(14)) * SS;
+                sg[i].w = sg[i].h = isz;
+                sg[i].y = HB / 2 - isz / 2;
                 sg[i].x = X; X += sg[i].w;
             } else {
                 X += (sg[i - 1].glyph ? SC(6) : sg[i].al < 255 || sg[i].t[0] == 0x2191 ? SC(9) :
@@ -2030,8 +2031,9 @@ static int layout(HDC dc, SEG *sg, int n, int compact, int HB)
     int gap = SC(3) * SS, yTop = HB / 2 - gap / 2 - h - top, yBot = HB / 2 + gap / 2 - top, yMid = HB / 2 - h / 2 - top;
     for (int i = 0; i < n;) {
         if (sg[i].glyph) {
-            if (i) X += SC(10) * SS;
-            sg[i].x = X; sg[i].w = sg[i].h = gs; sg[i].y = HB / 2 - gs / 2; X += gs;
+            int isz = sg[i].glyph == 2 ? SC(17) * SS : gs;
+            if (i) X += (sg[i].glyph == 2 ? SC(7) : SC(10)) * SS;
+            sg[i].x = X; sg[i].w = sg[i].h = isz; sg[i].y = HB / 2 - isz / 2; X += isz;
             i++;
             continue;
         }
@@ -2085,9 +2087,9 @@ static void find_groups(SEG *sg, int n)
 {
     bar->ngrp = 0;
     for (int i = 0; i < n && bar->ngrp < 8; i++) {
-        if (!sg[i].glyph) continue;
+        if (sg[i].glyph != 1) continue;
         RECT r = { sg[i].x / SS, sg[i].y / SS, (sg[i].x + sg[i].w) / SS, (sg[i].y + sg[i].h) / SS };
-        for (int k = i + 1; k < n && !sg[k].glyph; k++) {
+        for (int k = i + 1; k < n && sg[k].glyph != 1; k++) {
             if (sg[k].x / SS < r.left) r.left = sg[k].x / SS;
             if (sg[k].y / SS < r.top) r.top = sg[k].y / SS;
             if ((sg[k].x + sg[k].w) / SS > r.right) r.right = (sg[k].x + sg[k].w) / SS;
@@ -2141,7 +2143,7 @@ static void bar_draw(int force)
         } else if (gpuW) seg_watts(&sg[n++], M_GPUW, fg);
         if (gpuC) seg_mhz(&sg[n++], M_GPUCLK, fg);
         if (g_mask & (1u << M_VRAM)) {
-            seg_label(&sg[n++], L"VRAM", fg);
+            sg[n].glyph = 2; sg[n].sh = G_VRAM; n++;
             seg_pct(&sg[n++], M_VRAM, fg);
         }
         if (memC) {
@@ -2287,6 +2289,7 @@ static void bar_draw(int force)
             case G_GPU:  icoId = ICO_GPU; break;
             case G_DISK: icoId = ICO_DISK; break;
             case G_NET:  icoId = ICO_NET; break;
+            case G_VRAM: icoId = ICO_VRAM; break;
         }
         blit_fluent_icon(px, W, H, sg[i].x / SS, sg[i].y / SS, sg[i].w / SS, icoId);
     }

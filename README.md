@@ -6,6 +6,7 @@
   <a href="../../releases/latest"><img src="https://img.shields.io/badge/son%20s%C3%BCr%C3%BCm-v1.0-1F6FEB?style=for-the-badge&labelColor=0B2A5B" alt="Son sürüm"></a>
   <a href="../../releases/latest"><img src="https://img.shields.io/badge/Windows%2010%20%2F%2011-64%20bit-0078D4?style=for-the-badge&labelColor=0B2A5B" alt="Windows 10 / 11"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/%C3%BCcretsiz-AGPL--3.0-16A34A?style=for-the-badge&labelColor=0B2A5B" alt="Ücretsiz / AGPL-3.0"></a>
+  <a href="https://www.instagram.com/aydinrobotik/"><img src="https://img.shields.io/badge/Instagram-%40aydinrobotik-E4405F?style=for-the-badge&labelColor=0B2A5B&logo=instagram&logoColor=white" alt="Instagram @aydinrobotik"></a>
 </p>
 
 <p align="center">
@@ -26,17 +27,18 @@ Görev çubuğunda her bileşen kendi yüksek DPI uyumlu renkli simgesiyle **CPU
 
 <table>
   <tr>
-    <td align="center" width="16.6%"><img src="assets/icon_cpu.png" width="40" alt="CPU"><br><b>CPU</b><br><sub>Normal</sub></td>
-    <td align="center" width="16.6%"><img src="assets/icon_cpu_hot.png" width="40" alt="CPU Sıcak"><br><b>CPU ≥ 75°C</b><br><sub>Kırmızı Uyarı</sub></td>
-    <td align="center" width="16.6%"><img src="assets/icon_gpu.png" width="40" alt="GPU"><br><b>GPU</b><br><sub>Kullanım & VRAM</sub></td>
-    <td align="center" width="16.6%"><img src="assets/icon_ram.png" width="40" alt="RAM"><br><b>RAM</b><br><sub>Bellek</sub></td>
-    <td align="center" width="16.6%"><img src="assets/icon_disk.png" width="40" alt="SSD"><br><b>SSD</b><br><sub>Sıcaklık & Disk</sub></td>
-    <td align="center" width="16.6%"><img src="assets/icon_net.png" width="40" alt="Ağ"><br><b>Ağ</b><br><sub>Hız Testi</sub></td>
+    <td align="center" width="14.2%"><img src="assets/icon_cpu.png" width="40" alt="CPU"><br><b>CPU</b><br><sub>Normal</sub></td>
+    <td align="center" width="14.2%"><img src="assets/icon_cpu_hot.png" width="40" alt="CPU Sıcak"><br><b>CPU ≥ 75°C</b><br><sub>Kırmızı Uyarı</sub></td>
+    <td align="center" width="14.2%"><img src="assets/icon_gpu.png" width="40" alt="GPU"><br><b>GPU</b><br><sub>Ekran Kartı</sub></td>
+    <td align="center" width="14.2%"><img src="assets/icon_vram.png" width="40" alt="VRAM"><br><b>VRAM</b><br><sub>Video Bellek</sub></td>
+    <td align="center" width="14.2%"><img src="assets/icon_ram.png" width="40" alt="RAM"><br><b>RAM</b><br><sub>Bellek</sub></td>
+    <td align="center" width="14.2%"><img src="assets/icon_disk.png" width="40" alt="SSD"><br><b>SSD</b><br><sub>Sıcaklık & Disk</sub></td>
+    <td align="center" width="14.2%"><img src="assets/icon_net.png" width="40" alt="Ağ"><br><b>Ağ</b><br><sub>Hız Testi</sub></td>
   </tr>
 </table>
 
 ```text
-[CPU] 24%  58°    [GPU] 41%  52°  VRAM 38%    [RAM] 64%
+[CPU] 24%  58°    [GPU] 41%  52°  [VRAM] 38%    [RAM] 64%
 ```
 
 ---
