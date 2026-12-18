@@ -1,69 +1,129 @@
-# SysBar
+<p align="center">
+  <img src="assets/icon_cpu.png" alt="SysBar" width="76">
+</p>
 
-[![Son Sürüm](https://img.shields.io/github/v/release/caglargulcek/SysBar?label=sürüm&color=0078D4)](https://github.com/caglargulcek/SysBar/releases/latest)
-[![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0078D4?logo=windows)](https://github.com/caglargulcek/SysBar/releases/latest)
-[![Dil](https://img.shields.io/badge/dil-C%20(Win32)-555555)]()
-[![Lisans](https://img.shields.io/badge/lisans-AGPL--3.0-green)](LICENSE)
+<h1 align="center">SysBar</h1>
 
-**SysBar**, Windows 10 ve Windows 11 görev çubuğuna doğrudan yerleşen, tamamen Türkçe, ultra hafif bir sistem izleme aracıdır. Ekstra arka plan servisi veya ağır arayüz kütüphaneleri kullanmadan **CPU, GPU, VRAM, RAM, SSD, Pil ve Ağ** bilgilerini anlık olarak görev çubuğunda gösterir.
+<p align="center">
+  <b>Windows 10 ve Windows 11 görev çubuğu için hafif, %100 Türkçe sistem izleme aracı</b>
+</p>
+
+<p align="center">
+  <a href="../../releases/latest"><img src="https://img.shields.io/badge/son%20s%C3%BCr%C3%BCm-v1.0-1F6FEB?style=for-the-badge&labelColor=0B2A5B" alt="Son sürüm"></a>
+  <a href="../../releases/latest"><img src="https://img.shields.io/badge/Windows%2010%20%2F%2011-64%20bit-0078D4?style=for-the-badge&labelColor=0B2A5B" alt="Windows 10 / 11"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/lisans-AGPL--3.0-16A34A?style=for-the-badge&labelColor=0B2A5B" alt="AGPL-3.0"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/caglargulcek/SysBar/releases/download/v1.0/SysBar.exe">
+    <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%20SysBar.exe%20%C4%B0ndir%20(Windows)-16A34A?style=for-the-badge&labelColor=0F5132" alt="SysBar.exe İndir">
+  </a>
+  <br>
+  <a href="../../releases/latest">Sürüm notları</a>
+</p>
+
+> ✨ **Tek dosya, sıfır kurulum, ~280 KB.** Arka plan servisi kurmadan doğrudan Windows görev çubuğuna yerleşir; yalnızca **1–3 MB RAM** kullanır ve ekran kapandığında sensör okumayı kendiliğinden durdurur.
+
+---
+
+## 🎨 Windows 11 Fluent Simgeler
+
+Görev çubuğunda her bileşen kendi yüksek DPI uyumlu renkli simgesiyle **CPU → GPU → RAM** düzeninde gösterilir:
+
+<table>
+  <tr>
+    <td align="center" width="16.6%"><img src="assets/icon_cpu.png" width="40" alt="CPU"><br><b>CPU</b><br><sub>Normal</sub></td>
+    <td align="center" width="16.6%"><img src="assets/icon_cpu_hot.png" width="40" alt="CPU Sıcak"><br><b>CPU ≥ 75°C</b><br><sub>Kırmızı Uyarı</sub></td>
+    <td align="center" width="16.6%"><img src="assets/icon_gpu.png" width="40" alt="GPU"><br><b>GPU</b><br><sub>Kullanım & VRAM</sub></td>
+    <td align="center" width="16.6%"><img src="assets/icon_ram.png" width="40" alt="RAM"><br><b>RAM</b><br><sub>Bellek</sub></td>
+    <td align="center" width="16.6%"><img src="assets/icon_disk.png" width="40" alt="SSD"><br><b>SSD</b><br><sub>Sıcaklık & Disk</sub></td>
+    <td align="center" width="16.6%"><img src="assets/icon_net.png" width="40" alt="Ağ"><br><b>Ağ</b><br><sub>Hız Testi</sub></td>
+  </tr>
+</table>
 
 ```text
 [CPU] 24%  58°    [GPU] 41%  52°  VRAM 38%    [RAM] 64%
 ```
 
-## Öne Çıkan Özellikler
+---
 
-- **Windows 11 Fluent Simgeler:** Görev çubuğuna özel yüksek DPI uyumlu renkli simgeler:
+## 🚀 Neler yapabilirsiniz?
 
-  | CPU | CPU (≥ 75°C) | GPU | RAM | SSD | Ağ |
-  | :---: | :---: | :---: | :---: | :---: | :---: |
-  | <img src="assets/icon_cpu.png" width="32" alt="CPU"> | <img src="assets/icon_cpu_hot.png" width="32" alt="CPU Sıcak"> | <img src="assets/icon_gpu.png" width="32" alt="GPU"> | <img src="assets/icon_ram.png" width="32" alt="RAM"> | <img src="assets/icon_disk.png" width="32" alt="SSD"> | <img src="assets/icon_net.png" width="32" alt="Ağ"> |
+- 🖥️ **Görev çubuğunda anlık takip** — CPU, GPU, VRAM, RAM, SSD sıcaklığı, pil ve internet hızını ayrı bir pencere açmadan doğrudan görev çubuğunda görün.
+- 🔥 **75°C kırmızı CPU uyarısı** — İşlemci sıcaklığı **75°C ve üzerine** çıktığında CPU simgesi otomatik olarak kırmızıya döner; sıcaklık metinleri de tehlikeli sınırlarda turuncu ve kırmızı renk alır.
+- 📐 **Kaymayan sabit düzen** — Yüzdeler ve sıcaklıklar (`8%` → `71%` → `100%`) değiştikçe simgeler sağa sola zıplamaz; tüm değerler sabit genişlikli yuvalarda hizalanır.
+- 🌡️ **Kararlı sıcaklık okuması** — Sensör anlık olarak yanıt vermezse son geçerli sıcaklık korunur; derece bölümü gidip gelip çubuğu hareket ettirmez.
+- 📈 **Canlı geçmiş grafikleri** — Görev çubuğundaki herhangi bir bileşenin üzerine fareyle geldiğinizde son birkaç dakikanın grafiği anında açılır.
+- ⚡ **Ekstra donanım okumaları** — Sağ tık → *Diğer okumalar* üzerinden CPU/GPU güç tüketimi (Watt / TDP), GPU ve VRAM frekansı (MHz), GPU fan hızı (RPM / %), disk kullanımı ve pil şarj/tüketim değerlerini açabilirsiniz.
+- 🌐 **Tek tıkla hız testi** — Sağ tık → *Hız testi yap* ile indirme ve yükleme hızınızı doğrudan görev çubuğu üzerinden ölçün.
+- 🧩 **Esnek konum ve düzen** — Saat yanında, uygulamalardan sonra ya da sol tarafta; tek satır, iki satır veya otomatik düzen; tüm monitörler ve dikey görev çubukları desteklenir.
+- 🌗 **Açık ve koyu tema uyumu** — Windows görev çubuğunun açık veya koyu temasına otomatik uyum sağlar.
+- 🪶 **Ultra düşük kaynak kullanımı** — Saf Win32 C ile yazılmıştır; yalnızca sayı değiştiğinde yeniden çizer, ekran kapalıyken uykuya geçer.
+- 🇹🇷 **Tamamen Türkçe** — Sağ tık menüsü, grafik başlıkları, ipuçları ve tüm uyarı pencereleri %100 Türkçedir.
+- 🔄 **Otomatik güncelleme bildirimi** — Yeni sürüm çıktığında sağ tık menüsünde haber verir; indirme tamamen sizin kontrolünüzdedir.
 
-- **Akıllı Sıcaklık Uyarısı:** İşlemci sıcaklığı **75°C ve üzerine** çıktığında CPU simgesi otomatik olarak kırmızıya döner. Sıcaklık metinleri de eşik değerlere göre turuncu ve kırmızı renkle vurgulanır.
-- **Sabit Genişlikli, Kaymayan Düzen:** Kullanım oranları değiştikçe (`8%` → `71%` → `100%`) simgeler ve metinler sağa sola zıplamaz. Sıcaklık sensörü anlık olarak yanıt vermezse son geçerli değer korunur, düzen asla bozulmaz.
-- **CPU → GPU → RAM Sıralaması:** En sık takip edilen bileşenler soldan sağa düzenli şekilde konumlandırılır.
-- **%100 Türkçe Arayüz:** Sağ tık ayar menüsü, grafik pencereleri, fare ipuçları, hız testi ve tüm bildirimler tamamen Türkçedir.
-- **Ultra Hafif Performans:** Saf Win32 C kodu ile derlenir; tek `.exe` dosyasıdır (~280 KB), yalnızca **1–3 MB RAM** kullanır, sadece bir değer değiştiğinde yeniden çizer ve ekran kapandığında sensör okumayı durdurur.
-- **Anlık Kullanım Grafikleri:** Görev çubuğundaki herhangi bir bileşenin üzerine fareyle gelindiğinde son birkaç dakikanın canlı grafiğini gösterir.
-- **Esnek Görev Çubuğu Desteği:** Saat yanında, uygulamalardan sonra veya sol tarafta; tek satır / iki satır; çoklu monitör ve dikey görev çubuğu desteği.
-- **Tek Tıkla Hız Testi:** Sağ tık → *Hız testi yap* ile internet indirme/yükleme hızını doğrudan görev çubuğunda ölçer.
-- **Diğer Okumalar:** Sağ tık → *Diğer okumalar* menüsünden CPU gücü, GPU gücü (Watt / TDP), GPU ve VRAM frekansı, GPU fan hızı, disk kullanımı ve pil şarj/tüketim değerleri açılabilir.
+---
 
-## İndirme ve Kurulum
+## 💻 Sistem gereksinimleri
 
-1. [Releases](https://github.com/caglargulcek/SysBar/releases/latest) sayfasından `SysBar.exe` dosyasını indirin.
-2. `SysBar.exe` dosyasını çalıştırın.
-   - **CPU sıcaklığı** için Windows çekirdek sensör sürücüsü (PawnIO) yönetici yetkisi gerektirir; ilk açılışta **Sağ tık → Yönetici olarak çalıştır** ile başlatmanız önerilir.
-3. Windows açılışında otomatik başlaması için görev çubuğundaki SysBar'a **sağ tıklayıp → Windows ile başlat** seçeneğini işaretleyin.
+| | |
+|---|---|
+| **İşletim sistemi** | Windows 10 veya Windows 11 (64 bit) |
+| **İşlemci sıcaklığı** | Intel Core veya AMD Ryzen / EPYC (PawnIO sürücüsü ile) |
+| **Ekran kartı** | NVIDIA, AMD ve Intel GPU (DXGI / NVML / ADL) |
+| **RAM kullanımı** | ~1 – 3 MB |
 
-### Kısayollar
-- **Sol tık:** Windows Görev Yöneticisi'ni açar.
-- **Sağ tık:** Ayarlar menüsünü açar.
-- **Fareyle üzerine gelme:** Canlı geçmiş grafiğini gösterir.
+---
 
-## Kaldırma
+## 📦 Kurulum ve kullanım
 
-1. SysBar'a sağ tıklayıp **Windows ile başlat** seçeneğinin işaretini kaldırın (varsa `Program Files` kopyasını da temizler).
+1. [Son sürüm](../../releases/latest) sayfasından **`SysBar.exe`** dosyasını indirin.
+2. Dosyaya **sağ tıklayıp → Yönetici olarak çalıştır** deyin *(CPU sıcaklık sensörünü okuyan PawnIO sürücüsü yönetici yetkisi gerektirir)*.
+3. Windows açılışında kendiliğinden başlaması için görev çubuğundaki SysBar'a **sağ tıklayın → Windows ile başlat** seçeneğini işaretleyin.
+
+> 🛡️ Uygulama henüz kod imzası taşımadığı için Windows **"Bilinmeyen yayıncı"** uyarısı gösterebilir:
+> **Ek bilgi › Yine de çalıştır** ile devam edebilirsiniz.
+
+### 🖱️ Fare kısayolları
+
+| Eylem | Ne yapar? |
+|---|---|
+| **Sol tık** | Windows Görev Yöneticisi'ni açar |
+| **Sağ tık** | Ayarlar menüsünü açar |
+| **Üzerine gelme** | İlgili bileşenin canlı geçmiş grafiğini gösterir |
+
+---
+
+## 🗑️ Kaldırma
+
+1. SysBar'a sağ tıklayıp **Windows ile başlat** seçeneğinin işaretini kaldırın *(varsa `Program Files\SysBar` kopyasını da siler)*.
 2. **Çıkış** deyip uygulamayı kapatın ve `SysBar.exe` dosyasını silin.
-3. İsterseniz *Ayarlar → Uygulamalar* üzerinden PawnIO sürücüsünü kaldırabilirsiniz.
+3. İsterseniz *Ayarlar → Uygulamalar* bölümünden PawnIO sürücüsünü kaldırabilirsiniz.
 
-## Kaynak Koddan Derleme
+---
 
-**Windows (MSVC / Visual Studio):**
+## 🛠️ Kaynak koddan derleme
+
+**Windows (Visual Studio / MSVC):**
 ```bat
 build.bat msvc
 ```
 
-**Windows / Linux (MinGW-w64):**
+**Windows veya Linux (MinGW-w64):**
 ```bat
 build.bat
 ```
-veya:
 ```sh
 ./build.sh
 ```
 
-## Lisans
+---
 
-Bu proje **GNU AGPL-3.0** lisansı ile lisanslanmıştır — detaylar için [LICENSE](LICENSE) dosyasına bakın.  
+## 📄 Lisans
+
+Bu proje **GNU AGPL-3.0** lisansı ile lisanslanmıştır — ayrıntılar için [LICENSE](LICENSE) dosyasına bakın.  
 `pawnio/` klasöründeki sürücü modülleri **LGPL-2.1** lisanslıdır (bkz. [THIRD_PARTY.md](THIRD_PARTY.md)).
+
+---
+
+<sub>SysBar — Windows 10/11 görev çubuğu sistem monitörü · Açık kaynak (AGPL-3.0)</sub>
