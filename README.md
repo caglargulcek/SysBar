@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="../../releases/latest"><img src="assets/banner.png" alt="SysBar — Windows Görev Çubuğu Sistem Monitörü" width="100%"></a>
+  <a href="../../releases/latest"><img src="assets/banner.png?v=3" alt="SysBar — Windows Görev Çubuğu Sistem Monitörü" width="100%"></a>
 </p>
 
 <p align="center">
@@ -11,13 +11,13 @@
 
 <p align="center">
   <a href="https://github.com/caglargulcek/SysBar/releases/download/v1.0/SysBar.exe">
-    <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%20SysBar.exe%20%C4%B0ndir%20(Windows)-16A34A?style=for-the-badge&labelColor=0F5132" alt="SysBar.exe İndir">
+    <img src="assets/indir-windows.png" alt="Windows İçin Ücretsiz İndir — SysBar.exe" width="380">
   </a>
   <br>
   <a href="../../releases/latest">Sürüm notları</a>
 </p>
 
-> 🪶 **Yok gibi çalışır — çalıştığını bile hissetmezsiniz.** Yalnızca **~280 KB** boyutunda tek bir dosya, **1–3 MB RAM** ve **neredeyse %0 işlemci (CPU) tüketimi** ile bilgisayarınızı hiç yormaz. Sadece bir değer değiştiğinde yeniden çizer, ekran kapandığında kendini tamamen uykuya alır. **Tamamen ücretsiz ve reklamsızdır.**
+> 🪶 **Yok gibi çalışır — çalıştığını bile hissetmezsiniz.** Yalnızca **~290 KB** boyutunda tek bir dosya, **1–3 MB RAM** ve **neredeyse %0 işlemci (CPU) tüketimi** ile bilgisayarınızı hiç yormaz. Sadece bir değer değiştiğinde yeniden çizer, ekran kapandığında kendini tamamen uykuya alır. **Tamamen ücretsiz ve reklamsızdır.**
 
 ---
 
