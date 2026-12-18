@@ -2176,7 +2176,12 @@ static void bar_draw(int force)
     int bat = (g_mask & (1u << M_BAT)) && (g_ok[M_BAT] || g_everOk[M_BAT]);
     int batW = (g_mask & (1u << M_BATW)) && (g_ok[M_BATW] || g_everOk[M_BATW]);
     if (bat || batW) {
-        sg[n].glyph = 1; sg[n].sh = G_BAT; n++;
+        sg[n].glyph = 1; sg[n].sh = G_BAT; sg[n].al = 255;
+        if (g_batCharging) sg[n].c = g_light ? RGB(16, 150, 90) : RGB(52, 211, 153);
+        else if (g_ok[M_BAT] && g_val[M_BAT] <= 15) sg[n].c = g_light ? RGB(200, 25, 25) : RGB(248, 113, 113);
+        else if (g_ok[M_BAT] && g_val[M_BAT] <= 35) sg[n].c = g_light ? RGB(195, 110, 0) : RGB(251, 191, 36);
+        else sg[n].c = g_light ? RGB(16, 150, 90) : RGB(52, 211, 153);
+        n++;
         if (bat) {
             seg_pct(&sg[n++], M_BAT, fg);
             if (!g_batCharging && g_val[M_BAT] <= 15) sg[n - 1].c = g_light ? RGB(200, 25, 25) : RGB(255, 75, 65);
@@ -2245,8 +2250,14 @@ static void bar_draw(int force)
         for (int y = y0 < 0 ? 0 : y0; y < y1 && y < H; y++)
             for (int x = x0 < 0 ? 0 : x0; x < x1 && x < W; x++) segmap[y * W + x] = (BYTE)(i + 1);
     }
-    for (int i = 0; i < n; i++)
-        if (sg[i].glyph && sg[i].sh == G_BAT) draw_bat(mdc, sg[i].x, sg[i].y, sg[i].w);
+    for (int i = 0; i < n; i++) {
+        if (sg[i].glyph && sg[i].sh == G_BAT) {
+            draw_bat(mdc, sg[i].x, sg[i].y, sg[i].w);
+            int x0 = sg[i].x / SS - 1, x1 = (sg[i].x + sg[i].w) / SS + 1, y0 = sg[i].y / SS - 1, y1 = (sg[i].y + sg[i].h) / SS + 1;
+            for (int y = y0 < 0 ? 0 : y0; y < y1 && y < H; y++)
+                for (int x = x0 < 0 ? 0 : x0; x < x1 && x < W; x++) segmap[y * W + x] = (BYTE)(i + 1);
+        }
+    }
     GdiFlush();
 
     for (int y = 0; y < H; y++)
