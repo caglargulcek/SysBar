@@ -3,15 +3,15 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/badge/son%20s%C3%BCr%C3%BCm-v1.0-1F6FEB?style=for-the-badge&labelColor=0B2A5B" alt="Son sürüm"></a>
+  <a href="../../releases/latest"><img src="https://img.shields.io/badge/son%20s%C3%BCr%C3%BCm-v1.1-1F6FEB?style=for-the-badge&labelColor=0B2A5B" alt="Son sürüm"></a>
   <a href="../../releases/latest"><img src="https://img.shields.io/badge/Windows%2010%20%2F%2011-64%20bit-0078D4?style=for-the-badge&labelColor=0B2A5B" alt="Windows 10 / 11"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/%C3%BCcretsiz-AGPL--3.0-16A34A?style=for-the-badge&labelColor=0B2A5B" alt="Ücretsiz / AGPL-3.0"></a>
   <a href="https://www.instagram.com/aydinrobotik/"><img src="https://img.shields.io/badge/Instagram-%40aydinrobotik-E4405F?style=for-the-badge&labelColor=0B2A5B&logo=instagram&logoColor=white" alt="Instagram @aydinrobotik"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/caglargulcek/SysBar/releases/download/v1.0/SysBar.exe">
-    <img src="assets/indir-windows.png" alt="Windows İçin Ücretsiz İndir — SysBar.exe" width="380">
+  <a href="https://github.com/caglargulcek/SysBar/releases/download/v1.1/SysBar.exe">
+    <img src="assets/indir-windows.png?v=2" alt="Windows İçin Ücretsiz İndir — SysBar.exe" width="380">
   </a>
   <br>
   <a href="../../releases/latest">Sürüm notları</a>
@@ -74,8 +74,8 @@ Görev çubuğunda her bileşen kendi yüksek DPI uyumlu renkli simgesiyle **CPU
 ## 📦 Kurulum ve kullanım
 
 1. [Son sürüm](../../releases/latest) sayfasından **`SysBar.exe`** dosyasını indirin.
-2. Dosyaya **sağ tıklayıp → Yönetici olarak çalıştır** deyin *(CPU sıcaklık sensörünü okuyan PawnIO sürücüsü yönetici yetkisi gerektirir)*.
-3. Windows açılışında kendiliğinden başlaması için görev çubuğundaki SysBar'a **sağ tıklayın → Windows ile başlat** seçeneğini işaretleyin.
+2. `SysBar.exe` dosyasına **çift tıklayın** ve açılan yönetici iznini onaylayın *(CPU sıcaklık sensörünü okuyan PawnIO sürücüsü yönetici yetkisi gerektirir; uygulama bunu otomatik olarak ister)*.
+3. Windows açılışında kendiliğinden başlaması için görev çubuğundaki SysBar'a **sağ tıklayın → Windows ile başlat** seçeneğini işaretleyin *(Görev Zamanlayıcı'ya eklendiği için sonraki açılışlarda yönetici izni sormadan sessizce başlar)*.
 
 > 🛡️ Uygulama henüz kod imzası taşımadığı için Windows **"Bilinmeyen yayıncı"** uyarısı gösterebilir:
 > **Ek bilgi › Yine de çalıştır** ile devam edebilirsiniz.

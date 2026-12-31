@@ -163,7 +163,7 @@ static int app_dir(wchar_t *out)
 
 #define APP      L"SysBar"
 #define REGKEY   L"Software\\SysBar"
-#define VERSION  "1.0"
+#define VERSION  "1.1"
 #define REPO_URL L"https://github.com/caglargulcek/SysBar"
 #define RELEASES L"https://github.com/caglargulcek/SysBar/releases/latest"
 #define IG_URL   L"https://www.instagram.com/aydinrobotik/"
